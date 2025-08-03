@@ -14,7 +14,7 @@ function handleMsg(event){
 
   function send(){
     setStatus(true)
-    axios.post("https://render-bulkmail.onrender.com//sendmail",{msg:msg,emailList:emailList})
+    axios.post("https://render-bulkmail.onrender.com/sendmail",{msg:msg,emailList:emailList})
     .then((data) => {
   if (data.data === true) {
     alert("Email sent successfully");
